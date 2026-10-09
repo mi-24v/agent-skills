@@ -1,3 +1,6 @@
 [submodule "common-creation"]
 	path = common-creation-skills
 	url = https://github.com/common-creation/skills.git
+[submodule "superpowers"]
+	path = superpowers
+	url = https://github.com/obra/superpowers.git
