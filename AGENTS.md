@@ -12,6 +12,16 @@ ultrathink
 Treat design/spec documents as point-in-time context unless explicitly marked as current authoritative guidance.
 Do not generalize historical rationale into repository-wide constraints.
 
+## Agent delegation
+
+When running in T3 Code, use cross-provider delegation:
+
+- Codex: conversation, planning, implementation, and testing.
+- Claude Code: independent code review.
+- OpenCode: documentation and technical writing, using a suitable model.
+
+Do not substitute other providers for assigned roles.
+
 ## タスク実行ルール
 - ファイル編集前に必ず現在の内容を確認しなければならない
 - 各タスクの完了前に、期待通りの結果になっているか確認しなければならない
